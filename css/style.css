@@ -1,0 +1,65 @@
+html, body {
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+body {
+  position: relative;
+}
+
+body{
+    
+    background-image: url('/img/background.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100%;
+    width: 100%;
+    font-family: "Bitcount Single";
+}
+
+.egg{
+
+    position: absolute;
+    left: -77%;
+
+}
+.personagem{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.personagem img{
+
+    width: 300%;
+    
+}
+
+.personagem-legendas{
+   position: absolute;
+   left: 2.5%;
+   bottom: 2.5%;
+   height: 25%;
+   width: 90%;
+   color: red;
+   border: 2px solid red;
+}
+
+.legenda{
+
+    padding-left: 10px;
+
+}
+
+.paragrafo{
+
+    text-align: center;
+    font-weight: 500;
+    font-size: 42px;
+}
+
